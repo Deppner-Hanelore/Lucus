@@ -8,7 +8,7 @@ export default function HomePage() {
 
       <header className="top-nav">
         <div>
-          <p className="eyebrow">StrataLayer Systems</p>
+          <p className="eyebrow">LucusSystems</p>
           <strong className="nav-brand">Core Gateway Engine</strong>
         </div>
         <Link className="secondary-button" href="/dashboard">

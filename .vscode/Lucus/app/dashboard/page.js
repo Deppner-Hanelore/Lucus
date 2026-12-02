@@ -108,7 +108,7 @@ export default function DashboardPage() {
 
       <header className="header">
         <div>
-          <p className="eyebrow">StrataLayer Systems</p>
+          <p className="eyebrow">SLucus Systems</p>
           <h1>Zero-Egress Edge Minimization Framework</h1>
         </div>
         <p className="header-note">
